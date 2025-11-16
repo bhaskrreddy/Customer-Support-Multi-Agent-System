@@ -1,0 +1,58 @@
+[
+  {
+    "id": "KB001",
+    "category": "technical",
+    "title": "App Crashes - Troubleshooting",
+    "content": "If app crashes on startup: 1) Force close and restart device 2) Check for latest version 3) Clear app cache 4) Ensure 500MB free storage 5) Reinstall if needed. Usually resolved within 24 hours.",
+    "tags": ["crash", "startup", "mobile"]
+  },
+  {
+    "id": "KB002",
+    "category": "technical",
+    "title": "Login Issues",
+    "content": "For login problems: 1) Click Forgot Password 2) Check spam folder for reset link 3) Ensure Caps Lock off 4) Try different browser 5) Account locks after 5 failed attempts for 30 minutes.",
+    "tags": ["login", "password", "authentication"]
+  },
+  {
+    "id": "KB003",
+    "category": "technical",
+    "title": "Performance Issues",
+    "content": "To improve performance: 1) Close unnecessary tabs 2) Clear browser cache 3) Update to latest version 4) Check internet speed (min 5 Mbps) 5) Maintenance every Sunday 2-4 AM EST.",
+    "tags": ["performance", "slow", "speed"]
+  },
+  {
+    "id": "KB004",
+    "category": "billing",
+    "title": "Refund Policy",
+    "content": "30-day money back guarantee. Full refund within 30 days of purchase. Refund processed to original payment method in 5-7 business days. Email billing@company.com with order number.",
+    "tags": ["refund", "money back", "policy"]
+  },
+  {
+    "id": "KB005",
+    "category": "billing",
+    "title": "Payment Issues",
+    "content": "For double charges: Usually pending authorization + actual charge. Pending drops in 3-5 days. If both post, contact billing@company.com with date, amount, last 4 card digits. Refund within 48 hours.",
+    "tags": ["payment", "charge", "billing"]
+  },
+  {
+    "id": "KB006",
+    "category": "shipping",
+    "title": "Shipping Information",
+    "content": "Domestic: Standard 5-7 days (FREE over $50), Expedited 2-3 days ($9.99). Tracking sent via email within 24 hours. For delivery issues wait 24 hours, then contact support.",
+    "tags": ["shipping", "delivery", "tracking"]
+  },
+  {
+    "id": "KB007",
+    "category": "shipping",
+    "title": "Returns",
+    "content": "30-day return window. Item must be unused with original packaging. Return label provided for US customers. Refund: 2-3 days receipt + 1-2 days inspection + 3-5 days posting = 7-11 days total.",
+    "tags": ["return", "exchange", "refund"]
+  },
+  {
+    "id": "KB008",
+    "category": "product",
+    "title": "Product Support",
+    "content": "For product questions check help.company.com with 500+ articles and video tutorials. Compatibility information in product specifications. Contact support@company.com for specific inquiries.",
+    "tags": ["product", "support", "help"]
+  }
+]

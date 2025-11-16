@@ -1,0 +1,21 @@
+{
+  "llm": {
+    "provider": "groq",
+    "model": "llama-3.3-70b-versatile",
+    "temperature": 0.3,
+    "max_tokens": 2048,
+    "api_key_env": "GROQ_API_KEY"
+  },
+  "paths": {
+    "data_dir": "data",
+    "tickets_file": "data/tickets/support_tickets.csv",
+    "knowledge_base": "data/knowledge_base/kb.json",
+    "output_dir": "output",
+    "logs_dir": "logs"
+  },
+  "vector_db": {
+    "persist_directory": "data/faiss_db",
+    "collection_name": "support_kb",
+    "top_k": 2
+  }
+}

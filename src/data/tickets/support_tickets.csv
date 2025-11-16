@@ -1,0 +1,11 @@
+ticket_id,customer_name,customer_email,subject,message,category,priority,sentiment
+TECH001,John Smith,john@email.com,App crashes on startup,The app crashes immediately after I updated to the latest version on my iPhone 13. Need urgent help!,technical,high,frustrated
+TECH002,Sarah Johnson,sarah@email.com,Cannot login to account,I keep getting invalid credentials error even though my password is correct. Tried resetting twice.,technical,high,angry
+BILL001,Robert Williams,robert@email.com,Double charged on credit card,I was charged twice for my subscription this month - $49.99 on Oct 23rd. Please refund immediately!,billing,high,angry
+SHIP001,Thomas Brown,thomas@email.com,Package not delivered,Order #12345 shows delivered but I never received it. Tracking says left at door on Oct 20th.,shipping,high,worried
+PROD001,Patricia Garcia,patricia@email.com,Product compatibility question,Does your wireless keyboard work with iPad Pro 2023? What's the battery life?,product,low,neutral
+GEN001,Kevin Thompson,kevin@email.com,Enterprise plans inquiry,We need volume discount for 50 employees. Do you offer enterprise plans with premium features?,general,medium,interested
+REF001,Jessica Lewis,jessica@email.com,Refund request,Product doesn't work as advertised. Want full refund. Purchased 5 days ago order #11223.,refund,high,disappointed
+TECH003,Mike Chen,mike@email.com,Slow performance,Application running very slow lately. Takes forever to load pages and sometimes freezes.,technical,medium,concerned
+BILL002,Lisa Anderson,lisa@email.com,Need invoice,Need invoice for September payment for accounting records. Please send to this email.,billing,low,positive
+PROD002,Christopher Lee,chris@email.com,Damaged product,Laptop received has cracked screen. Box was damaged too. Need replacement ASAP order #98765.,product,high,angry
